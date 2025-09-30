@@ -1,3 +1,13 @@
+/*
+    - Configured SMTP properties for Gmail by adding the settings to connect to Gmail's SMTP server,
+      ensuring communication over a secure TLS connection.
+    - Used Gmail account credentials for session authentication.
+    - Created an email with specified sender, recipient, subject, and body and sent it using Gmail's
+      SMTP server.
+    - Added a temporary main method to test the EmailSender can connect to the Gmail server and send
+      a test message.
+*/
+
 package com.hertmtt.emailapp;
 
 import javax.mail.*;
@@ -7,7 +17,7 @@ import java.util.Properties;
 public class EmailSender {
     public static void sendEmail(String to, String subject, String body) {
         final String username = "youremail@gmail.com"; // Replace with your Gmail username
-        final String password = "yourapppassword"; // Replace with your Gmail password
+        final String password = "yourpassword"; // Replace with your Gmail password
 
         Properties prop = new Properties();
         prop.put("mail.smtp.host", "smtp.gmail.com");
@@ -38,7 +48,7 @@ public class EmailSender {
 
     public static void main(String[] args) {
         // Example email details - replace with actual recipient details
-        String to = "recipient@example.com"; // recipient's email (change to real recipient)
+        String to = "youremail@gmail.com"; // recipient's email (change to real recipient)
         String subject = "Test Email from Java App";
         String body = "Hello, this is a test email sent from the Java EmailSender class.";
 

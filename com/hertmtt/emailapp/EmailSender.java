@@ -17,7 +17,7 @@ import java.util.Properties;
 public class EmailSender {
     public static void sendEmail(String to, String subject, String body) {
         final String username = "youremail@gmail.com"; // Replace with your Gmail username
-        final String password = "yourpassword"; // Replace with your Gmail password
+        final String password = "password"; // Replace with your Gmail password
 
         Properties prop = new Properties();
         prop.put("mail.smtp.host", "smtp.gmail.com");
